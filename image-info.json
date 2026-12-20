@@ -1,15 +1,15 @@
 [
     {
-        "Id": "sha256:32cd852baea1986f7f3574102bc9d960cbd6b675747e6b112a59a0bc238c1d7f",
+        "Id": "sha256:8947d55a9723dab1ebd28f1a323c540cf7a9839d885069143fdadac0fd898fad",
         "RepoTags": [
             "ghcr.io/righettod/toolbox-codescan:main",
             "ghcr.io/righettod/toolbox-codescan:nightly"
         ],
         "RepoDigests": [
-            "ghcr.io/righettod/toolbox-codescan@sha256:32cd852baea1986f7f3574102bc9d960cbd6b675747e6b112a59a0bc238c1d7f"
+            "ghcr.io/righettod/toolbox-codescan@sha256:8947d55a9723dab1ebd28f1a323c540cf7a9839d885069143fdadac0fd898fad"
         ],
         "Comment": "buildkit.dockerfile.v0",
-        "Created": "2026-12-13T00:31:17.326354274Z",
+        "Created": "2026-12-20T00:22:45.738715983Z",
         "Config": {
             "Env": [
                 "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
@@ -22,11 +22,11 @@
             "Labels": {
                 "org.opencontainers.image.authors": "dominique.righetto@gmail.com",
                 "org.opencontainers.image.base.name": "righettod/toolbox-codescan:main",
-                "org.opencontainers.image.created": "2026-12-13T00:28:38.615Z",
+                "org.opencontainers.image.created": "2026-12-20T00:20:40.821Z",
                 "org.opencontainers.image.description": "Customized toolbox to perform offline scanning of a code base.",
                 "org.opencontainers.image.documentation": "https://github.com/righettod/toolbox-codescan",
                 "org.opencontainers.image.licenses": "GPL-3.0",
-                "org.opencontainers.image.revision": "4ddc300cd61f6536178e70d86f0b3c136a43d8d3",
+                "org.opencontainers.image.revision": "ab663355a9262159f052ead2978fb6d696effb58",
                 "org.opencontainers.image.source": "https://github.com/righettod/toolbox-codescan",
                 "org.opencontainers.image.title": "toolbox-codescan",
                 "org.opencontainers.image.url": "https://github.com/righettod/toolbox-codescan",
@@ -37,55 +37,55 @@
         },
         "Architecture": "amd64",
         "Os": "linux",
-        "Size": 1328464007,
+        "Size": 1319823512,
         "RootFS": {
             "Type": "layers",
             "Layers": [
-                "sha256:2dbe8c98febd7694a110964da523db76d0540c7a6477b38c2f25122d81b5b24a",
-                "sha256:a49374a8010275b597cb596014b1eceab4c6ae24577e88c5690639e16bada1cb",
-                "sha256:bc7c8a7df471f811af775db318b09446400fa61fff721440b59a2aecdc112e9a",
+                "sha256:855889d32447ce372fa8c98ee62f260af318983a1580b4470812cfb1e5a75124",
+                "sha256:78633ae794afb2c22a5d48aff742814f65fba9d32378f20d0109f1a63a2dd891",
+                "sha256:57c5ed616d7af2bdfb1e3a33fb497f83ea321e4972f11f038b23a5c26f90c2a8",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-                "sha256:7208c7a9a59f96eb6b3fddb94ab47ca751f2d013fbb5851f3d4f16cb523a1bb7",
+                "sha256:412c0bad855036eba161e9e82f61f4eb2c1230b53a62bf43a84e40e8e4e424c8",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-                "sha256:e6a3fc6ac66abad53b37e7aaa37fd8fea08ee4390ec87a8e8491a1194dd67c72",
-                "sha256:5776c8a07e7d9ac5756916f2d04d9e9fc48f300c3da41b9d2d6f0996a2a94d37",
+                "sha256:2f476e0002c24af91ea2636ad533b33ad028f0ffec8067dc6652bbc230c60eb6",
+                "sha256:9c6a1c3bc12f9419eeff9951945a5821270c288f39abbc62cf02626fa07e96cb",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-                "sha256:448d317b8a4e6c6f4b34e2092bf7d9443ea5ad0a34a7c2eea23b91bd1b425dc3",
-                "sha256:47c6fb949c6315424ff4c2a807851b8016f9aba0f19ee6dba045dedad2ac80be",
-                "sha256:aad4c732204c2e6dd740ecd61e8f705c30fd0bb8257982f2e456ac54c991d0f4",
-                "sha256:7fa7886d3adb4ecafccdf7c85148a810729cfc6abe24799843d7f5c2648a1da3",
-                "sha256:7723f11c55b2455d075c5b5be171228b40613850d8e6af75cf53f623ce19cc71",
-                "sha256:d385527af34e9c05b5c53d161f0d20c05d64bd91f04920e9b40e0362c13b2001",
-                "sha256:b65acb77b5c7796bc9d411d3edcfa45553939190849f91fae0f59a9093ca631a",
-                "sha256:2992386dfd504ecc5e49279ab02ebfe86e0c6fcdf9d4acc661efe10dd479611a",
-                "sha256:b5dd20f344dbd478ef6c2eaea8df2df2216fd1af7bafabe4e06cbbdb6d3833e6",
-                "sha256:68c4db059fbf3a34b4fd04b5edcc00e912462e5da4ed2e13d7baa0f42ab28ed2",
-                "sha256:83e1f0b66cfdfa2553c39976f81060de54922a78fbd90cece04ae25b31aaa483",
-                "sha256:f22ee9ef6dd788706da9d6c5e7798ba08eadbb09df8ee18f7551f178163c462d",
-                "sha256:e8b388f8d1d3e6281e3d1d705fecc7eb4d3029970cfd59c4c4f8a7dd13514e8d",
-                "sha256:aefd78fee1a466f2215f3aa03fe48d3cc138337cfe0c5e64b7331b7980bea656",
+                "sha256:18b994c9ae392d8170f2339a485061942d32e6063615ed5ed4641ceb5705b7c5",
+                "sha256:97f14e4659388d8389464986f14cd72cd61a2e5ecbb57d2b6573a84de08b6d3d",
+                "sha256:d1a4908da844e9a87ab2c582a97450800e52b40cf0dc13b5975e86d3356997c8",
+                "sha256:24159d0af9167fe4c7ee153e845db78c01c09aa4f8d68d7d72000831314f4c02",
+                "sha256:59539643ca46f46273411bc17e623fce3ed62f9fdf91fc0b3b6773aa95fa2cb0",
+                "sha256:57ce70378158092f0247b724ab213c79c176a72765a904f29febdbe83e79b06f",
+                "sha256:f2e7c3556c0fcc2e49248a8292d77b2638b41c94e2e3fa2e747575e8db322e3f",
+                "sha256:3d052b2e846bd261c3523217e077ee9704610191497292b57e9d07fbfd8a59af",
+                "sha256:97c8e9d8023d4d2c185965a147dafea3144c705c570d8a4e41b2a6aed00e1b16",
+                "sha256:c69715c94f3f1efa161ed8270f8c182e00478b44d3fe8d2606736b6b49eb7d23",
+                "sha256:4dd31213ab4e6ba31f88de8b40623c1e576a81ed3c7939b91a639b31ae58f90f",
+                "sha256:8120c94329a26a28b00a5c3b54e4fd9bfa7d8a17f9aa9c8b7c8f1f56b804077b",
+                "sha256:ee5ff5f5b4ab3c57746d461291d58402aab9ec4bf04375478d8e0273de989b83",
+                "sha256:0de2948807f4d14076e3a09d5a961ea6012f0a1a3649b2c83efb0895a9e4e6ab",
                 "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-                "sha256:adca51a700c884e12639f80c431879d02b59a01185a6a8c30711508fb37376a0",
-                "sha256:1d48a5627b744d125202295079e31a186dece9cbc89ef52629716048c8cef5a7",
-                "sha256:c033442eeb4c3d37857798f16721a3c156906eb20c6ce1e8142fee778accc9a1",
-                "sha256:be5b2d474dd380667ca6f5d52e76013d76cced0e575194bfe0b4105a4ac76a9f",
-                "sha256:e44fad36b34daa64592d77d35c683d884c720a83cdc7606cfefac96e9cadeef0"
+                "sha256:0c6185d6439e5e1411b87b9ad6e71e0e493e98dea293d424a4f9d8f89fabe0fe",
+                "sha256:813f0b0e86647f469d03574d5dca755e64810550413a9eae13f4dc1f560c096b",
+                "sha256:d537b417de9e46eb460ec35e7726fa0f5f02727b50a2ae78f2f5a95567d7bcc2",
+                "sha256:b6cb859d6b8e9a28f34e8e318755ae265de796f64c9335ee897dfc912032f4e8",
+                "sha256:bb8be56d37d9d75df4e3ef3987eeb93c7253c4bff36cc2f3d40396c878c650d2"
             ]
         },
         "Metadata": {
-            "LastTagTime": "2026-12-13T00:31:57.760358367Z"
+            "LastTagTime": "2026-12-20T00:23:21.997522033Z"
         },
         "Descriptor": {
             "mediaType": "application/vnd.oci.image.index.v1+json",
-            "digest": "sha256:32cd852baea1986f7f3574102bc9d960cbd6b675747e6b112a59a0bc238c1d7f",
+            "digest": "sha256:8947d55a9723dab1ebd28f1a323c540cf7a9839d885069143fdadac0fd898fad",
             "size": 856
         },
         "Identity": {
             "Build": [
                 {
-                    "Ref": "t7s8jjznsxiquut0tvqske65u",
-                    "CreatedAt": "2026-12-13T00:31:57.766965421Z"
+                    "Ref": "j6xtimozhg48tk6sahv9noctv",
+                    "CreatedAt": "2026-12-20T00:23:22.002619003Z"
                 }
             ]
         }
